@@ -1,0 +1,5 @@
+qa/r*/
+qa/flow/
+qa/lighthouse/
+qa/rec/
+.DS_Store
