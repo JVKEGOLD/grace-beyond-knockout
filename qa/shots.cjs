@@ -34,7 +34,7 @@ async function run(engine, w, h, tag, opts = {}) {
     const cta = document.querySelector('[data-hero-first]').getBoundingClientRect();
     const crisis = document.querySelector('.crisis-line').getBoundingClientRect();
     const mk = document.querySelector('.mark').getBoundingClientRect(), ac = document.querySelector('.top-actions').getBoundingClientRect();
-    return { hdrGap: Math.round(ac.left - mk.right), overflow: sw > iw, sw, iw, h1: document.querySelectorAll('h1').length, minFont: min, minEl, ctaBottom: Math.round(cta.bottom), crisisBottom: Math.round(crisis.bottom), vh: innerHeight, storage: sessionStorage.length + localStorage.length, cookies: document.cookie };
+    return { grace: (document.title + document.body.innerText + document.documentElement.outerHTML).toLowerCase().split('grace').length - 1, hdrGap: Math.round(ac.left - mk.right), overflow: sw > iw, sw, iw, h1: document.querySelectorAll('h1').length, minFont: min, minEl, ctaBottom: Math.round(cta.bottom), crisisBottom: Math.round(crisis.bottom), vh: innerHeight, storage: sessionStorage.length + localStorage.length, cookies: document.cookie };
   });
   await p.screenshot({ path: `${out}/${tag}-top.png` });
   if (!opts.noScroll) {

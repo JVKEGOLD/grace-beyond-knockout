@@ -80,7 +80,7 @@ const ok = (c, m) => { console.log((c ? 'PASS ' : 'FAIL ') + m); if (!c) process
   await p.reload({ waitUntil: 'networkidle' });
   ok((await p.title()) === 'Weather forecast', 'quiet mode survives a reload in this tab');
   await p.locator('[data-quiet]').tap();
-  ok((await p.title()).startsWith('Grace Beyond'), 'quiet mode off restores the title');
+  ok((await p.title()).startsWith('Life Choices'), 'quiet mode off restores the title');
 
   ok(outside.length === 0, 'no outside requests during browsing and submit: ' + JSON.stringify(outside));
 
