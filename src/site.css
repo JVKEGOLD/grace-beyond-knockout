@@ -304,6 +304,8 @@ em{font-style:italic}
 }
 @media (max-width:899px){
   .top{gap:8px}
+  .scene-cap{display:none}
+  .hero-low{margin-top:auto}
 }
 @media (max-width:520px){
   .mark-tag{display:none}
