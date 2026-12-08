@@ -1,4 +1,4 @@
-/* Grace Beyond, one knockout homepage (design preview).
+/* Life Choices, one knockout homepage (design preview).
    G's lake and light, B's line, F's question and first-step button. */
 @font-face{font-family:"Newsreader";src:url(assets/fonts/newsreader.woff2) format("woff2");font-weight:300 400;font-style:normal;font-display:swap}
 @font-face{font-family:"Newsreader";src:url(assets/fonts/newsreader-italic.woff2) format("woff2");font-weight:300 400;font-style:italic;font-display:swap}
@@ -43,7 +43,6 @@ em{font-style:italic}
 .mark-icon{width:26px;height:26px;flex:none;fill:var(--lemon);stroke:var(--ember);stroke-width:1.6;stroke-linecap:round}
 .mark-icon circle{stroke:none}
 .mark-word{font:400 22px/1 var(--serif);letter-spacing:.005em;white-space:nowrap}
-.mark-tag{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--lav2);white-space:nowrap}
 .top-actions{display:flex;align-items:center;gap:8px;flex:none}
 .chip-btn{min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid rgba(236,230,243,.4);background:transparent;color:var(--lav);font-size:15px;font-weight:700;cursor:pointer}
 .chip-btn[aria-pressed=true]{background:var(--lav);color:var(--night);border-color:var(--lav)}
@@ -308,8 +307,7 @@ em{font-style:italic}
   .hero-low{margin-top:auto}
 }
 @media (max-width:520px){
-  .mark-tag{display:none}
-  .leave .dots{display:none}
+    .leave .dots{display:none}
   .mark-word{font-size:20px}
   .chip-btn,.leave{padding:0 13px}
   :root{--bar:52px}
