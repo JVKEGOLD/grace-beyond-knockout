@@ -75,7 +75,8 @@ em{font-style:italic}
 
 /* the lake */
 .lake{position:relative;background:var(--night)}
-.lake-stage{position:sticky;top:0;height:100vh;height:100svh;margin-bottom:-100vh;margin-bottom:-100svh;overflow:hidden;z-index:0}
+.lake-track{position:absolute;inset:0;z-index:0}
+.lake-stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
 .lake-canvas{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity 1.2s ease}
 .lake-canvas.on{opacity:1}
 .lake-fallback{position:absolute;inset:0;background:linear-gradient(180deg,#0b0713 0%,#1c1330 38%,#32223f 50%,#1e1430 51%,#120b1d 100%);z-index:-1}
@@ -108,8 +109,8 @@ em{font-style:italic}
 
 /* morning (paper) */
 .morning,.feel,.who,.next,.faq{background:var(--paper);color:var(--ink)}
-.morning{position:relative;padding:clamp(170px,20vw,260px) 0 clamp(64px,8vw,110px)}
-.morning::before{content:"";position:absolute;left:0;right:0;top:0;height:clamp(160px,18vw,250px);background:linear-gradient(180deg,var(--night) 0%,#24182f 14%,#4a3050 34%,#8c5f72 54%,#c99a92 70%,#ecd6c2 86%,var(--paper) 100%);pointer-events:none}
+.morning{position:relative;padding:clamp(88px,11vw,140px) 0 clamp(64px,8vw,110px)}
+.morning::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:linear-gradient(90deg,rgba(246,238,195,0),rgba(246,238,195,.55) 30%,rgba(246,238,195,.55) 70%,rgba(246,238,195,0));pointer-events:none}
 .q-grid{position:relative;display:grid;gap:44px}
 .q{font:400 clamp(40px,7.2vw,84px)/1.02 var(--serif);letter-spacing:-.022em;color:var(--ink);text-wrap:balance;max-width:12ch}
 .yes{margin-top:18px;font:italic 300 clamp(64px,11vw,128px)/.9 var(--serif);color:var(--rust);letter-spacing:-.02em}

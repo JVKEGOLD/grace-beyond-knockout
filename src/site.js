@@ -330,7 +330,7 @@
       if (k > 0.01) {
         var wr = c.createRadialGradient(W * 0.35, hz, 0, W * 0.35, hz, W * 0.7);
         wr.addColorStop(0, rgba([230, 160, 125], 0.22 * k)); wr.addColorStop(1, rgba([230, 160, 125], 0));
-        c.fillStyle = wr; c.fillRect(0, hz, W, (H - hz) * 0.6);
+        c.fillStyle = wr; c.fillRect(0, hz, W, H - hz);
       }
       c.save(); c.globalAlpha = 0.35; c.beginPath(); c.moveTo(0, hz);
       for (var mm = 0; mm < ridge[1].length; mm++) c.lineTo(ridge[1][mm][0], hz + (hz - ridge[1][mm][1]) * 0.6);
@@ -365,8 +365,9 @@
         c.globalCompositeOperation = 'source-over'; c.globalAlpha = 1; c.filter = 'blur(' + (0.7 * dpr).toFixed(1) + 'px)'; c.drawImage(gl, 0, 0); c.filter = 'none';
       } else c.drawImage(gl, 0, 0);
       c.restore();
-      var bf = c.createLinearGradient(0, H * 0.8, 0, H); bf.addColorStop(0, 'rgba(18,11,29,0)'); bf.addColorStop(1, 'rgba(18,11,29,1)');
-      c.fillStyle = bf; c.fillRect(0, H * 0.8, W, H * 0.2 + 1);
+      // the lake scene keeps its water to the bottom edge (it meets the morning section cleanly); the closing glow fades out
+      if (near) { var bf = c.createLinearGradient(0, H * 0.8, 0, H); bf.addColorStop(0, 'rgba(18,11,29,0)'); bf.addColorStop(1, 'rgba(18,11,29,1)');
+      c.fillStyle = bf; c.fillRect(0, H * 0.8, W, H * 0.2 + 1); }
       if (near) { var tf = c.createLinearGradient(0, 0, 0, H * 0.18); tf.addColorStop(0, 'rgba(18,11,29,1)'); tf.addColorStop(1, 'rgba(18,11,29,0)'); c.fillStyle = tf; c.fillRect(0, 0, W, H * 0.18); }
       var pool = c.createRadialGradient(vx, H, 0, vx, H, spread * 0.9);
       pool.addColorStop(0, rgba(ORANGE, 0.14 * reveal * fade)); pool.addColorStop(1, rgba(ORANGE, 0));
