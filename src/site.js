@@ -1,4 +1,4 @@
-/* Life Choices, one knockout homepage (design preview).
+/* Grace Beyond, one knockout homepage (design preview).
    No network requests, no cookies, nothing typed is stored or sent. The only thing kept is the
    Quiet mode on/off flag (sessionStorage), so the setting survives a reload in this tab. */
 (function () {
